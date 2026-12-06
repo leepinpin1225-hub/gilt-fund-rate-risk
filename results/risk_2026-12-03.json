@@ -1,0 +1,86 @@
+{
+ "asof": "2026-12-03",
+ "total_mv": 4223031886.61,
+ "dv01_gbp": 2997721,
+ "fund_duration": 7.1,
+ "buckets": [
+  {
+   "bucket": "0-5y",
+   "dv01": 369931,
+   "mv_m": 1646.0,
+   "share": 12.3
+  },
+  {
+   "bucket": "5-10y",
+   "dv01": 665108,
+   "mv_m": 1066.2,
+   "share": 22.2
+  },
+  {
+   "bucket": "10-20y",
+   "dv01": 828788,
+   "mv_m": 801.6,
+   "share": 27.6
+  },
+  {
+   "bucket": "20y+",
+   "dv01": 1133894,
+   "mv_m": 703.5,
+   "share": 37.8
+  }
+ ],
+ "scenarios": [
+  {
+   "name": "Parallel +100bp",
+   "bp": 100,
+   "pnl_gbp_m": -299.8,
+   "pnl_pct": -7.1
+  },
+  {
+   "name": "Parallel -100bp",
+   "bp": -100,
+   "pnl_gbp_m": 299.8,
+   "pnl_pct": 7.1
+  },
+  {
+   "name": "Sep 2022 size shock (UK 10y monthly avg, Aug to Sep)",
+   "bp": 117,
+   "pnl_gbp_m": -350.7,
+   "pnl_pct": -8.31
+  },
+  {
+   "name": "Aug to Oct 2022 (UK 10y monthly avg)",
+   "bp": 178,
+   "pnl_gbp_m": -533.6,
+   "pnl_pct": -12.64
+  }
+ ],
+ "n_months": 321,
+ "var95_m": 83.9,
+ "var99_m": 122.9,
+ "es95_m": 117.3,
+ "var95_pct": 1.99,
+ "var99_pct": 2.91,
+ "top_rises": [
+  {
+   "month": "2022-09",
+   "bp": 117
+  },
+  {
+   "month": "2022-10",
+   "bp": 61
+  },
+  {
+   "month": "2022-06",
+   "bp": 47
+  },
+  {
+   "month": "2023-06",
+   "bp": 41
+  },
+  {
+   "month": "2022-01",
+   "bp": 37
+  }
+ ]
+}
